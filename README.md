@@ -1,3 +1,5 @@
+https://github.com/Student-Ivan/sales-bonus
+
 # Проектная работа "Пряники"
 5 спринт, модуль JS
 
